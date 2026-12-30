@@ -6,6 +6,8 @@ AI Asset Studio 是一款面向 AI 素材创作者、设计师及独立开发者
 
 项目支持本地化部署，采用 Python 3.11+、Streamlit、httpx、Pillow、SQLite 与 python-dotenv 构建，为创作者提供自主、灵活、可扩展的 AI 素材创作体验。
 
+### 1.角色生成功能预览
+
 ![工作台首页](assets/workbench.png)
 
 ## 启动
