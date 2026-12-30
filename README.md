@@ -1,6 +1,10 @@
 # AI Asset Studio
 
-为 Create 生成角色、外貌卡片、穿搭、背景和自定义图片。应用在本机运行，使用 Python 3.11+、Streamlit、httpx、Pillow、SQLite 与 python-dotenv。
+AI Asset Studio 是一款面向 AI 素材创作者、设计师及独立开发者的轻量级 AI 视觉素材创作工具，旨在提供一个灵活、可控、高效的自主素材创作平台。
+
+用户可以根据自身创作需求，自定义 Prompt、配置 AI 生图 API、组合视觉特征及调整生成参数，快速构建角色形象、外貌特征、服装穿搭、场景背景及其他个性化视觉素材，降低素材创作门槛，提高 AI 素材生产效率。
+
+项目支持本地化部署，采用 Python 3.11+、Streamlit、httpx、Pillow、SQLite 与 python-dotenv 构建，为创作者提供自主、灵活、可扩展的 AI 素材创作体验。
 
 ![工作台首页](assets/workbench.png)
 
