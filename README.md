@@ -10,7 +10,25 @@ AI Asset Studio 是一款面向 AI 素材创作者、设计师及独立开发者
 
 ![工作台首页](assets/workbench.png)
 
+### 2.外貌特征功能预览
+![工作台首页](assets/appearance.png)
+
+### 3.穿搭素材功能预览
+![工作台首页](assets/style.png)
+
+### 4.背景图片功能预览
+![工作台首页](assets/background.png)
+
+### 5.自定义素材功能预览
+![工作台首页](assets/custom.png)
+
+### 6.素材库功能预览
+![工作台首页](assets/material.png)
+
+
 ## 启动
+
+只需申请一个 Seedream 生图 API 即可使用！！！！！
 
 - macOS 双击 [启动工作台.command](启动工作台.command)。
 - Windows 双击 [启动工作台.bat](启动工作台.bat)。
